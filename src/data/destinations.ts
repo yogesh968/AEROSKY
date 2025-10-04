@@ -44,6 +44,45 @@ export interface Restaurant {
 
 export const destinations: Destination[] = [
   { 
+    id: "santorini",
+    name: "Santorini",
+    country: "Greece",
+    image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800&q=80",
+    description: "Stunning white-washed buildings with blue domes overlooking the Aegean Sea.",
+    rating: 4.9,
+    price: "$299",
+    featured: true,
+    attractions: [{ id: "oia-sunset", name: "Oia Sunset", image: "https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=500&q=80", description: "World-famous sunset views", rating: 4.9, type: "Scenic View", duration: "2-3 hours" }],
+    hotels: [{ id: "canaves-oia", name: "Canaves Oia", image: "https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?w=500&q=80", description: "Luxury cliffside hotel with infinity pools", rating: 4.9, price: "$650/night", amenities: ["Infinity Pool", "Sea View", "Spa", "Fine Dining"] }],
+    restaurants: [{ id: "ambrosia", name: "Ambrosia", image: "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=500&q=80", description: "Gourmet Mediterranean cuisine with caldera views", rating: 4.8, cuisine: "Mediterranean", priceRange: "$$$" }]
+  },
+  { 
+    id: "bali",
+    name: "Bali",
+    country: "Indonesia",
+    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80",
+    description: "Island paradise with lush rice terraces, stunning beaches, and vibrant cultural heritage.",
+    rating: 4.7,
+    price: "$199",
+    featured: true,
+    attractions: [{ id: "ubud-monkey-forest", name: "Ubud Monkey Forest", image: "https://images.unsplash.com/photo-1584554376968-5e6f8cdc7162?w=500&q=80", description: "Sacred sanctuary with hundreds of monkeys", rating: 4.5, type: "Nature", duration: "2-3 hours" }],
+    hotels: [{ id: "four-seasons-bali", name: "Four Seasons Resort Bali", image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80", description: "Luxury villas with private pools", rating: 4.9, price: "$750/night", amenities: ["Private Pool", "Beach Access", "Spa", "Yoga Classes"] }],
+    restaurants: [{ id: "locavore", name: "Locavore", image: "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=500&q=80", description: "Award-winning restaurant using local ingredients", rating: 4.8, cuisine: "Modern Indonesian", priceRange: "$$$" }]
+  },
+  { 
+    id: "paris",
+    name: "Paris",
+    country: "France",
+    image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80",
+    description: "The City of Light, famous for its art, cuisine, architecture, and romantic ambiance.",
+    rating: 4.8,
+    price: "$349",
+    featured: true,
+    attractions: [{ id: "eiffel-tower", name: "Eiffel Tower", image: "https://images.unsplash.com/photo-1543349689-9a4d426bee8e?w=500&q=80", description: "Iconic iron lattice tower", rating: 4.7, type: "Monument", duration: "2-3 hours" }],
+    hotels: [{ id: "ritz-paris", name: "Ritz Paris", image: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80", description: "Historic luxury hotel in the heart of Paris", rating: 4.9, price: "$1100/night", amenities: ["Spa", "Fine Dining", "Concierge", "Bar"] }],
+    restaurants: [{ id: "le-jules-verne", name: "Le Jules Verne", image: "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=500&q=80", description: "Michelin-starred restaurant in the Eiffel Tower", rating: 4.8, cuisine: "French", priceRange: "$$$$" }]
+  },
+  { 
     id: "mumbai",
     name: "Mumbai",
     country: "India",

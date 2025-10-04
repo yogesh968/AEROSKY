@@ -101,6 +101,28 @@ const Index = () => {
             </p>
           </div>
 
+          {/* Stats Section */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+            <Card className="text-center p-6 border-none shadow-soft bg-gradient-ocean/5 hover:bg-gradient-ocean/10 transition-all duration-300">
+              <CardContent className="pt-6">
+                <h3 className="text-4xl font-bold text-primary mb-2">30+</h3>
+                <p className="text-muted-foreground">Destinations</p>
+              </CardContent>
+            </Card>
+            <Card className="text-center p-6 border-none shadow-soft bg-gradient-ocean/5 hover:bg-gradient-ocean/10 transition-all duration-300">
+              <CardContent className="pt-6">
+                <h3 className="text-4xl font-bold text-primary mb-2">50,000+</h3>
+                <p className="text-muted-foreground">Happy Travelers</p>
+              </CardContent>
+            </Card>
+            <Card className="text-center p-6 border-none shadow-soft bg-gradient-ocean/5 hover:bg-gradient-ocean/10 transition-all duration-300">
+              <CardContent className="pt-6">
+                <h3 className="text-4xl font-bold text-primary mb-2">4.9</h3>
+                <p className="text-muted-foreground">Average Rating</p>
+              </CardContent>
+            </Card>
+          </div>
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {features.map((feature, index) => (
               <Card 

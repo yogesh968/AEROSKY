@@ -25,7 +25,7 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2 group">
-            <Plane className="h-8 w-8 text-primary group-hover:rotate-12 transition-transform duration-300" />
+            <img src="/src/assets/logo.svg" alt="TravelX Logo" className="h-10 w-auto" />
             <span className="text-xl font-bold bg-gradient-ocean bg-clip-text text-transparent">
               TravelX
             </span>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+  <path d="M42 25L25 35L20 30L42 25Z" fill="url(#gradient)"/>
+  <path d="M42 25L30 42L25 35L42 25Z" fill="url(#gradient)"/>
+  <path d="M60 20H65.5L72 40H67L65.5 35H60L58.5 40H53.5L60 20ZM64.5 31L62.5 24L60.5 31H64.5Z" fill="url(#gradient)"/>
+  <path d="M73 20H78V36H85V40H73V20Z" fill="url(#gradient)"/>
+  <path d="M87 20H92V40H87V20Z" fill="url(#gradient)"/>
+  <path d="M95 20H100C105.523 20 110 24.477 110 30C110 35.523 105.523 40 100 40H95V20ZM100 36C102.5 36 105 33.5 105 30C105 26.5 102.5 24 100 24H100V36Z" fill="url(#gradient)"/>
+  <path d="M112 20H117L123.5 31V20H128V40H123L116.5 29V40H112V20Z" fill="url(#gradient)"/>
+  <path d="M130 20H135V40H130V20Z" fill="url(#gradient)"/>
+  <path d="M137 20H142V40H137V20Z" fill="url(#gradient)"/>
+</svg>

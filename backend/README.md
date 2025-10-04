@@ -2,15 +2,7 @@
 
 Backend server for handling contact form submissions with file storage and email notifications.
 
-## Features
-
-✅ **File Storage**: Saves all submissions as JSON files
-✅ **Email Notifications**: Sends beautiful HTML emails to yogakumar221@gmail.com
-✅ **Data Persistence**: Maintains a master log of all submissions
-✅ **Email Reply**: Reply-to field set to sender's email
-✅ **Beautiful Emails**: Professional HTML email template
-✅ **Error Handling**: Robust error handling and logging
-
+## Feat 
 ## Quick Setup (5 Minutes)
 
 ### Step 1: Install Dependencies
